@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="index.css">
+  <title>Interactive Form Validator</title>
+</head>
+<body>
+  <div class="container">
+    <h2>Interactive Form Validator</h2>
+    <form id="myForm">
+      <div class="form-control" id="usernameControl">
+        <label>Username</label>
+        <input type="text" id="username" placeholder="Enter username" required>
+        <span class="counter" id="usernameCounter">0/15</span>
+        <small>Error message</small>
+      </div>
+
+      <div class="form-control" id="passwordControl">
+        <label>Password</label>
+        <input type="password" id="password" placeholder="Enter password" required>
+        <button type="button" class="toggle-btn" id="togglePassword">Show</button>
+        <small>Error message</small>
+      </div>
+
+      <div class="form-control" id="confirmPasswordControl">
+        <label>Confirm Password</label>
+        <input type="password" id="confirmPassword" placeholder="Confirm password" required>
+        <small>Error message</small>
+      </div>
+
+      <div class="form-control" id="phoneControl">
+        <label>Phone Number (Optional)</label>
+        <input type="text" id="phone" placeholder="e.g. 05012345678">
+        <small>Error message</small>
+      </div>
+
+      <div class="form-control" id="ageControl">
+        <label>Age</label>
+        <input type="number" id="age" placeholder="Enter age" required>
+        <small>Error message</small>
+      </div>
+
+      <button type="submit" id="submitBtn" disabled>Submit</button>
+    </form>
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>
